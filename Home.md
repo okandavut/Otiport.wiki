@@ -20,7 +20,7 @@ Kullanıcı , admin , danışman
 * Aile bireyde gördüğü profil nesnelerini ekler.
 * Varolan profil nesnelerini listeler
 * Varolan profil nesnelerini kaldırabilir
-### * Rapor sayfası
+###  Rapor sayfası
 * Kullanıdığı tedaviler , ilaçlar ve profil nesnelerini içeren bir rapor oluşturulabilecektir.
 * Bu rapor için ayrı bir sayfa yapılsın mı emin değilim?
 ###  Danışmanlar sayfası

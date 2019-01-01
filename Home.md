@@ -26,7 +26,7 @@ Kullanıcı , admin , danışman
 ###  Danışmanlar sayfası
 * Danışmanlar sayfasında kullanıcı sistemde kayıtlı danışmanları listeler
 * İstediği danışmana tıklayıp acılan modalde danışman bilgilerini görür ve modal üzerindeki mesaj gönder kısmından mesaj gönderme sayfasına yonlendırılır.
-### * Sıkça sorulan sorular sayfası
+###  Sıkça sorulan sorular sayfası
 * Sayfada S.S.S listelemesi yapılır.
 ###  Mesajlar bölümü
 * Başka kullanıcılar ile mesajlaşma kısmı olacaktır.
